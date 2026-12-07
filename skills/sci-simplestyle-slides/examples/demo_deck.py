@@ -306,8 +306,8 @@ def build_demo_pptx() -> Path:
         ],
         bullet_space=14,
         takeaway=[
-            ("观众常见疑问：", {"size": 16.5, "bold": True, "color": BRIGHT_BLUE}),
-            ("精简上下文是否损失准确率？实测准确率保持 99% 且推理耗时同步减半。", {"size": 16.5, "bold": True, "color": DARK_BLUE}),
+            ("精度与速度双提升：", {"size": 16.5, "bold": True, "color": BRIGHT_BLUE}),
+            ("精简上下文未损失关键信息，实测准确率保持 99% 且推理耗时减半。", {"size": 16.5, "bold": True, "color": DARK_BLUE}),
         ],
     )
     add_picture_fit(s5, figs["tokens"], 6.25, 1.05, 6.62, 5.40)

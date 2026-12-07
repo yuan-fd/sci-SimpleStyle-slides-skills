@@ -22,9 +22,9 @@ Build rigorous, pure-white scientific slide decks that look like they were craft
 2. **Balanced Detail, Controlled Density & Progressive Disclosure**
    - Every slide carries **one clear core claim + concrete supporting details** — never an unreadable wall of prose.
    - Never cram complex mechanisms onto a single overcrowded slide: **split into 2–3 sequential slides**, or use **minimal native progressive animations** (e.g., `Appear`) to reveal steps cleanly.
-3. **Audience-First Q&A Mindset**
-   - While designing every slide, explicitly ask: *"If I were sitting in the audience looking at this slide right now, what question or skepticism would immediately pop into my head?"*
-   - Answer that question directly via concrete evidence on the same slide or seamlessly on the very next slide.
+3. **Audience-First Q&A Mindset (Internal Thinking & Review Check)**
+   - While designing and reviewing every slide, explicitly ask: *"If I were sitting in the audience looking at this slide right now, what question or skepticism would immediately pop into my head?"*
+   - Weave the answer **naturally** as concrete evidence/bullets on the same slide or the next — **never** print literal meta-labels like `"Audience Question:"` or `"观众常见疑问："` onto the slide itself.
 
 ## Visual & Typography Iron Laws
 

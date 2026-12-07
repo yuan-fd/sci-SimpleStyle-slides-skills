@@ -9,9 +9,9 @@ These real failure modes frequently appear when LLMs generate slides unsupervise
 1. **Pastel Rounded Cards & Weird Boxes**
    - *Symptom*: Wrapping every bullet group in rounded `#EAF2F8` / `#FFF8DC` cards or colored left-stripe callouts.
    - *Fix*: Delete all decorative containers. Use plain borderless bullets directly on `#FFFFFF`.
-2. **Bottom "Next Question / Key Takeaway" Banner Boxes**
-   - *Symptom*: Tacking a light-blue framed box onto the bottom of content slides summarizing what comes next.
-   - *Fix*: Make the slide itself self-explained; if a closing takeaway is needed, write one crisp borderless bold line directly on white.
+2. **Meta-Labels & Bottom "Next Question / Audience Q&A" Banners**
+   - *Symptom*: Tacking a light-blue framed box onto the bottom of content slides (`"Next Question:"`), or printing literal review-checklist labels like `"Audience Question:"` / `"观众常见疑问："` on slides.
+   - *Fix*: Audience Q&A is an **authoring & audit mindset**, not slide text. Present the answer naturally as concrete findings or a plain borderless bold takeaway line directly on white.
 3. **Muddy, Washed-Out Colors**
    - *Symptom*: Using grayish blue (`#254061`), washed-out charcoal (`#1A1A1A`), or rainbow multi-color palettes.
    - *Fix*: Use strictly pure `#000000`, `#002060`, `#0033CC`, and `#C00000`.
